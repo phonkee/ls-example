@@ -1,0 +1,17 @@
+title: My Favorite Rust Libraries
+author: Peter Vrba <phonkee@phonkee.eu>
+description: A curated list of Rust libraries for various purposes.
+
+sections:
+  sections:
+    - name: api-crates
+      description: API crates
+
+# libs contains list of urls to selected libraries
+libs:
+  - https://crates.io/crates/human-panic
+  - url: https://crates.io/crates/crates_io_api
+    section: api-crates
+  - https://lib.rs/crates/utoipa
+  - https://lib.rs/crates/enum-iterator
+  - https://lib.rs/crates/string_cache
